@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                   // Modern JS output
+    "module": "CommonJS",                 // For Node.js
+    "rootDir": "./",                      // Source files root
+    "outDir": "./dist",                   // Compiled JS output
+    "strict": true,                       // Enable all strict type-checking
+    "esModuleInterop": true,              // Allows import cors from 'cors'
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,                 // Skip type checking of dependencies
+    "moduleResolution": "node",           // Node module resolution
+    "resolveJsonModule": true,
+    "sourceMap": true                     // Optional, useful for debugging
+  },
+  "include": ["index.ts"],                // Your TS files
+  "exclude": ["node_modules"]
+}
